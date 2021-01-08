@@ -1,5 +1,9 @@
 Welcome to the mhsgateway wiki!
 
-## Screenshoots
+## Screenshots
 
+![Screenshot1](screenshots/1.png)
 
+![Screenshot2](screenshots/2.png)
+
+![Screenshot3](screenshots/3.png)
